@@ -30,11 +30,11 @@ set_target_properties(ImgTag PROPERTIES PREFIX "" SUFFIX ".dylib")
 # Plugins Admin reads the installed version from the dylib's current_version.
 target_link_options(ImgTag PRIVATE "-Wl,-current_version,${PROJECT_VERSION}")
 
-# cmake --install build: copies the plugin and its toolbar icon into
+# cmake --install build: copies the plugin and its toolbar icons into
 # Nextpad++. Quit the editor first.
 set(IMGTAG_INSTALL_DIR "$ENV{HOME}/Library/Application Support/Nextpad++/plugins/ImgTag")
 install(TARGETS ImgTag DESTINATION "${IMGTAG_INSTALL_DIR}")
-install(FILES toolbar.png DESTINATION "${IMGTAG_INSTALL_DIR}")
+install(FILES toolbar.png toolbar_dark.png DESTINATION "${IMGTAG_INSTALL_DIR}")
 
 # Tests (no host needed): ctest --test-dir build
 #  - imgtag-core: tag parsing and editing, paths, markup; a second build runs

@@ -112,10 +112,12 @@ Intel), runs on macOS 11 or later, and records its version in the file.
 
 ```sh
 ctest --test-dir build    # the tests
-cmake --install build     # copy the plugin and its toolbar icon into Nextpad++; quit Nextpad++ first
+cmake --install build     # copy the plugin and its toolbar icons into Nextpad++; quit Nextpad++ first
 ```
 
 ## License
 
-GPL-3.0, as the original plugin (see `LICENSE`). `toolbar.png` is the
-original plugin's toolbar icon, scaled to 32 × 32 pixels.
+GPL-3.0, as the original plugin (see `LICENSE`). The toolbar icons
+(`toolbar.png`, `toolbar_dark.png`) are drawn by `tools/make-toolbar-icons.m`
+in the style of Nextpad++'s own icons, so they also work when Nextpad++
+colors plugin icons.
